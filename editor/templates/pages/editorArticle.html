@@ -1,0 +1,187 @@
+{% extends "baseEditor.html" %} {% load sass_tags %} {% load static %} {% block css %}
+<link
+    href="{% sass_src 'css/articles.scss' %}"
+    rel="stylesheet"
+    type="text/css" />
+{% endblock %} {% block content %}
+<div class="pt-10 pb-10 pl-3 pr-3">
+    <h2 class="text-4xl text-center mb-4">Заголовок</h2>
+
+    <div class="xl:flex gap-6">
+        <div class="editor-side mb-2">
+            <form
+                class="create-article__form pl-3"
+                id="form"
+                method="POST"
+                enctype="multipart/form-data">
+                {% csrf_token %}
+                <div class="editor-input__group">
+                    <label for="" class="editor-label">URL</label>
+                    {{ form.slug }}
+                    {{ form.slug.errors }}
+                </div>
+                <div class="editor-input__group">
+                    <label for="" class="editor-label">Тег</label>
+                    {{ form.tag }}
+                    {{ form.tag.errors }}
+                </div>
+                <div class="editor-input__group">
+                    <label for="" class="editor-label">Заголовок</label>
+                    {{ form.title }}
+                    {{ form.title.errors }}
+                </div>
+                <div class="editor-input__group">
+                    <label for="" class="editor-label">Обложка</label>
+                    {{ form.thumbnail }}
+                    {{ form.thumbnail.errors }}
+                </div>
+                <div class="editor-input__group">
+                    <label for="" class="editor-label">Содержание статьи</label>
+                    <div class="article">{{ form.description }}</div>
+                </div>
+                <div class="editor-input__group">
+                    <label for="" class="editor-label">Дата публикации</label>
+                    {{ form.created_date }}
+                </div>
+                <div class="editor-input__group">
+                    <label for="" class="editor-label label-draft"
+                        >Черновик</label
+                    >
+                    {{ form.draft }}
+                </div>
+                <button
+                    type="submit"
+                    id="send_btn"
+                    
+                    class="text-xl rounded-lg p-4 py-1 bg-red-500 text-white hover:bg-slate-500 transition-colors disabled:bg-gray-400 disabled:text-gray-200">
+                    Отправить
+                </button>
+            </form>
+        </div>
+        <div class="editor-side">
+            <button type="button" id="previewBtn" class="editor-toggle-btn">Показать отдельную страницу</button
+            >
+
+            <div id="previewList">
+                <p class="w-fit list-preview__url" id="url">
+                    https://ovitec.ru/articles/...
+                </p>
+                <div class="grid-cols-1 articles">
+                    <div class="list-preview flex flex-col w-fit">
+                        <div class="articles__item">
+                            <p class="articles__tag" id="tag">Тег</p>
+                            <img
+                                class="min-w-[358px] w-[18vw] articles__thumbnail"
+                                id="preview-image"
+                                src="{% if form.instance.image %}{{ form.instance.image.url }}{% else %}{% static 'preview.png' %}{% endif %}" />
+                            <p class="articles__date">
+                                6 сентября 2024 г. 10:14
+                            </p>
+                            <h3 class="font-bold articles__title" id="title">
+                                Заголовок
+                            </h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="previewFull" class="hidden">
+                <div class="article container">
+                    <a class="article__back" href="#">
+                        <svg
+                            xmlns="http://www.w3.org/2000/svg"
+                            fill="none"
+                            viewBox="0 0 24 24"
+                            stroke-width="1.5"
+                            stroke="currentColor"
+                            class="size-6">
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                d="M6.75 15.75 3 12m0 0 3.75-3.75M3 12h18" />
+                        </svg>
+                        <span>назад</span>
+                    </a>
+                    <div class="article__item m-0">
+                        <div class="article__thumbnail">
+                            <img
+                                class="w-full object-cover article__thumbnail"
+                                id="preview-image-full"
+                                src=""
+                                alt="" />
+                            <p id="previewFull-tag" class="articles__tag">
+                                ТЕГ
+                            </p>
+                        </div>
+                        <p class="article__date">6 сентября 2024 г. 10:14</p>
+                        <h3 id="previewFull-title" class="article__title">
+                            Заголовок
+                        </h3>
+
+                        <div id="previewFull-content" class="ql-editor">
+                            <div class="article__descr">
+                                {{ article.description.html | safe }}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://unpkg.com/just-validate@latest/dist/just-validate.production.min.js"></script>
+<script>
+    let previewBtn = document.getElementById("previewBtn");
+    let previewFull = document.getElementById("previewFull");
+    let previewList = document.getElementById("previewList");
+
+    previewBtn.addEventListener("click", function (e) {
+        previewBtn.textContent =
+            previewBtn.textContent === "Показать отдельную страницу"
+                ? "Показать вид в списке"
+                : "Показать отдельную страницу";
+        previewFull.classList.toggle("hidden");
+        previewList.classList.toggle("hidden");
+    });
+
+    document
+        .getElementById("id_thumbnail")
+        .addEventListener("change", function (event) {
+            const file = event.target.files[0];
+            const reader = new FileReader();
+            reader.onload = function (e) {
+                document.getElementById("preview-image").src = e.target.result;
+                document.getElementById("preview-image-full").src =
+                    e.target.result;
+            };
+            reader.readAsDataURL(file);
+        });
+    let tag = document.getElementById("id_tag");
+    let tagPreview = document.getElementById("tag");
+    tag.addEventListener("input", (e) => {
+        tagPreview.textContent = tag.value;
+        document.getElementById('previewFull-tag').textContent = tag.value;
+    });
+
+    let slug = document.getElementById("id_slug");
+    let urlPreview = document.getElementById("url");
+    slug.addEventListener("input", (e) => {
+        urlPreview.textContent = "https://ovitec.ru/articles/" + slug.value;
+    });
+
+    let title = document.getElementById("id_title");
+    let titlePreview = document.getElementById("title");
+    title.addEventListener("input", (e) => {
+        titlePreview.textContent = title.value;
+        document.getElementById('previewFull-title').textContent = title.value;
+    });
+
+    let editor = document.getElementsByClassName("ql-editor");
+    let editorPreview = document.getElementById("previewFull-content");
+    editor[0].addEventListener("mouseover", (e) => {
+        editorPreview.innerHTML = editor[0].innerHTML;
+    });
+
+</script>
+{% endblock %}

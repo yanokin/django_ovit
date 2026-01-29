@@ -1,0 +1,36 @@
+{% extends "base.html" %} {% load static %} {% block css %} {% load sass_tags %}
+{% include 'django_quill/media.html' %}
+<link
+    href="{% sass_src 'css/articles.scss' %}"
+    rel="stylesheet"
+    type="text/css" />
+{% endblock %} {% block content %}
+<div class="article articles-container container">
+    <a class="article__back" href="{% url 'core:articles' %}">
+        <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke-width="1.5"
+            stroke="currentColor"
+            class="size-6">
+            <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M6.75 15.75 3 12m0 0 3.75-3.75M3 12h18" />
+        </svg>
+        <span>назад</span>
+    </a>
+    <div class="article__item">
+        <div
+            class="article__thumbnail"
+            style='background-image: url("/{{ article.thumbnail }}")'>
+            <p class="articles__tag">{{ article.tag }}</p>
+        </div>
+        <p class="article__date">{{ article.created_date }}</p>
+        <h3 class="article__title">{{ article.title }}</h3>
+        
+        <div class="ql-editor"><div class="article__descr">{{ article.description.html | safe }}</div></div>
+    </div>
+</div>
+{% endblock %}

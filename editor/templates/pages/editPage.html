@@ -1,0 +1,27 @@
+{% extends "baseEditor.html" %} {% load filterDict %}{% load static %} {% load sass_tags %} {% block css %}
+<link href="{% static 'css/editor.css' %}" rel="stylesheet" type="text/css" />
+{% endblock %} {% block content %}
+<div class="mx-auto w-fit py-28 px-8 bg-slate-100">
+    <form class="edit-page__form" id="form" method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        <div class="editor-input__group">
+            <label for="" class="editor-label">Заголовок</label>
+            {{ form.title }}
+        </div>
+        <div class="editor-input__group">
+            <label for="" class="editor-label">Описание</label>
+            {{ form.description }}
+        </div>
+        <div class="editor-input__group">
+            <label for="" class="editor-label">Ключевые слова</label>
+            {{ form.keywords }}
+        </div>
+        {% if form.subject.errors %}{{ form.subject.errors }}{% endif %}
+        <button
+            type="submit"
+            class="w-full text-xl rounded-lg p-4 py-1 bg-red-500 text-white hover:bg-slate-500 transition-colors disabled:bg-gray-400 disabled:text-gray-200">
+            Отправить
+        </button>
+    </form>
+</div>
+{%endblock%}

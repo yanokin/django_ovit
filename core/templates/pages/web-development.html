@@ -1,0 +1,285 @@
+{% extends "base.html" %} {% load sass_tags %} {% block css %}
+<link
+    href="{% sass_src 'css/web.scss' %}"
+    rel="stylesheet"
+    type="text/css" />
+    <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+{% endblock %} {% block content %} {% load static %}
+<h1 class="visually-hidden">Разработка сайтов</h1>
+<section class="web-back">
+    <div class="hero-web container">
+        <div class="hero-web__block">
+            <h2 class="hero-web__header">
+                Создание продающих сайтов с акцентом на дизайне
+            </h2>
+            <button class="hero-web__btn">
+                <a href="#contact">Оставить заявку</a>
+            </button>
+            <p class="hero-web__descr">
+                Заполните форму и мы свяжемся с вами в течение рабочего дня
+            </p>
+        </div>
+    </div>
+
+    <div class="action container">
+        <div class="action__block lamp">
+            <h3 class="action__header">Создание</h3>
+            <p class="action__descr">
+                Комплексный подход к проектированию прототипов и программной
+                разработке, учитывающий особенности бизнеса
+            </p>
+        </div>
+        <div class="action__block hand">
+            <h3 class="action__header">Поддержка</h3>
+            <p class="action__descr">
+                Техническая поддержка и программная доработка, предлагаем
+                компетентные меры по развитию бизнеса
+            </p>
+        </div>
+        <div class="action__block cube">
+            <h3 class="action__header">Разработка</h3>
+            <p class="action__descr">
+                Разработка структуры сайт, прототипирование, адаптивный дизайн и
+                мобильные версии сайтов
+            </p>
+        </div>
+        <div class="action__block top">
+            <h3 class="action__header">Продвижение</h3>
+            <p class="action__descr">
+                SEO - оптимизация, увлечение конверсии и продаж, поисковая и
+                техническая аналитика
+            </p>
+        </div>
+    </div>
+
+    <div class="project container">
+        <div class="swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="project__preview">
+                        <img
+                            src="{% static "./img/web/beauty.png" %}"
+                            alt=""
+                            class="project__img" />
+                    </div>
+                    <div class="project__descr">
+                        <h2 class="project__header">Beauty&CO.</h2>
+                        <p class="project__descr-text">
+                            Наши сотрудники – это команда творческих и
+                            талантливых профессионалов, которые не боятся
+                            принимать вызовы и искать новые возможности для
+                            роста и развития.
+                        </p>
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="project__preview">
+                        <img
+                            src="{% static "./img/web/oubr.png" %}"
+                            alt=""
+                            class="project__img" />
+                    </div>
+                    <div class="project__descr">
+                        <h2 class="project__header">ОУБР</h2>
+                        <p class="project__descr-text">
+                            Наши сотрудники – это команда творческих и
+                            талантливых профессионалов, которые не боятся
+                            принимать вызовы и искать новые возможности для
+                            роста и развития.
+                        </p>
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="project__preview">
+                        <img
+                            src="{% static "./img/web/serovodorod.png" %}"
+                            alt=""
+                            class="project__img" />
+                    </div>
+                    <div class="project__descr">
+                        <h2 class="project__header">
+                            Центр восстановительного лечения и реабилитации
+                        </h2>
+                        <p class="project__descr-text">
+                            Наши сотрудники – это команда творческих и
+                            талантливых профессионалов, которые не боятся
+                            принимать вызовы и искать новые возможности для
+                            роста и развития.
+                        </p>
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="project__preview">
+                        <img
+                            src="{% static "./img/web/patio.png" %}"
+                            alt=""
+                            class="project__img" />
+                    </div>
+                    <div class="project__descr">
+                        <h2 class="project__header">Иль Патио</h2>
+                        <p class="project__descr-text">
+                            Наши сотрудники – это команда творческих и
+                            талантливых профессионалов, которые не боятся
+                            принимать вызовы и искать новые возможности для
+                            роста и развития.
+                        </p>
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="project__preview">
+                        <img
+                            src="{% static "./img/web/millenium.png" %}"
+                            alt=""
+                            class="project__img" />
+                    </div>
+                    <div class="project__descr">
+                        <h2 class="project__header">Фитнес-клуб "Миллениум"</h2>
+                        <p class="project__descr-text">
+                            Наши сотрудники – это команда творческих и
+                            талантливых профессионалов, которые не боятся
+                            принимать вызовы и искать новые возможности для
+                            роста и развития.
+                        </p>
+                        <div class="swiper-button-prev"></div>
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="matte container">
+        <div class="steps-web">
+            <h2 class="steps-web__header">4 шага к вашему идеальному сайту</h2>
+            <div class="steps-web__descr">
+                Работа начинается до официального старта проекта. Специалист
+                коммерческой службы и бизнес-аналитик погружаются в ваш бизнес и
+                выясняют задачи, которые стоят перед проектом. После подписания
+                договора начинается создание веб-решения. После завершения работ
+                не бросаем вас, мы готовы оказывать техподдержку и
+                совершенствовать цифровое решение дальше. Мы уверены в качестве
+                выпускаемых решений, поэтому даём 6 месяцев гарантии.
+            </div>
+            <div class="steps-web__list">
+                <div class="steps-web__item">
+                    <span class="steps-web__number">1</span>
+                    <p class="steps-web__item-text">
+                        На этапе проработки ТЗ и дизайна мы выясняем все
+                        требования и продумываем визуал будущего решения. По
+                        результатам этого этапа будет готова полная концепция
+                        проекта, с которой вы сможете продолжить разработку с
+                        нами или в любой другой компании.
+                    </p>
+                </div>
+                <div class="steps-web__item">
+                    <span class="steps-web__number">2</span>
+                    <p class="steps-web__item-text">
+                        Дальше следует этап дизайна. UI/UX-специалисты
+                        прорабатывают макеты всех страниц и готовят кликабельный
+                        прототип веб-решения. Вы увидите, как будет выглядеть
+                        интерфейс продукта. Прототип позволяет внести
+                        корректировки до полноценного внедрения дизайна.
+                    </p>
+                </div>
+                <div class="steps-web__item">
+                    <span class="steps-web__number">3</span>
+                    <p class="steps-web__item-text">
+                        После стартует этап разработки. Верстальщики оформляют
+                        дизайн-макеты в код, а разработчики отвечают за
+                        функциональную часть веб-решения. Вся работа делится на
+                        спринты, по результатам которых вы можете отследить
+                        прогресс.
+                    </p>
+                </div>
+                <div class="steps-web__item">
+                    <span class="steps-web__number">4</span>
+                    <p class="steps-web__item-text">
+                        Далее разработанное цифровое решение переходит на этап
+                        тестирования. Специалисты по тестированию отвечают за
+                        качество разрабатываемого продукта, следят за
+                        соответствием требованиям ТЗ и разработанному дизайну.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="section" id="contact">
+    <div id="contact" class="container contact">
+        <div class="contact__block">
+            <div class="contact__info">
+                <h2 class="contact__header">Все еще сомневаетесь?</h2>
+                <p class="contact__descr">
+                    <span class="contact__descr-head"
+                        >Закажите
+                        <span class="contact__bold">БЕСПЛАТНУЮ</span>
+                        консультацию!</span
+                    ><br />
+                    На бесплатной консультации вы узнаете какой сайт лучше
+                    подойдет для вашего бизнеса, его стоимость и сроки
+                    разработки продающего сайта.
+                </p>
+            </div>
+            <form class="contact-form" method="post">
+                {% csrf_token %}
+                {% for field in form %}
+                    {{ field }}
+                {% endfor %}
+                <p class="contact-form__agreement">
+                    Нажимая на кнопку, я соглашаюсь на обработку персональных
+                    данных и даю согласие на получение рассылки
+                </p>
+                {% if success %}
+                <p class="contact-form__success" style="color: green">Сообщение удачно отправлено.</p>
+                {% endif %}
+                <button type="submit" class="contact-form__btn">Отправить</button>
+              </form>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
+
+{% block js %}
+<script type="module">
+    import Swiper from "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.mjs";
+    var swiper = new Swiper(".swiper", {
+    
+        navigation: {
+            nextEl: ".swiper-button-next",
+            prevEl: ".swiper-button-prev",
+        },
+        loop: true,
+        allowTouchMove: false,
+        // autoplay: {
+        //     delay: 3200,
+        // },
+    });
+</script>
+<script src="https://unpkg.com/imask"></script>
+<script type="module">
+    console.log('asdas')
+    const selector = document.getElementById("id_phone");
+    IMask(
+        document.getElementById('id_phone'),
+        {
+            mask: '+{7} (000) 000-00-00'
+        }
+    )
+</script>
+<script type='text/javascript'>
+    document.addEventListener('DOMContentLoaded', function() { 
+        window.location = '#{{ anchor }}'
+    })
+    </script>
+{% endblock %}

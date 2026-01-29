@@ -1,0 +1,542 @@
+.nav__link {
+    color: rgb(255, 255, 255);
+}
+
+.hero {
+    position: relative;
+    display: flex;
+    background-image: url(../img/index/home.gif);
+    background-repeat: no-repeat;
+    height: 100vh;
+    min-height: 50vw;
+}
+
+// .hero__video {
+//     z-index: -1;
+//     position: absolute;
+//     top:0;
+//     left:0;
+// }
+
+.hero__header {
+    z-index: 10;
+    align-content: center;
+    // padding: 25% 0;
+    padding-right: 847px;
+    color: white;
+
+    font-family: Magistral;
+    font-size: 75px;
+    font-weight: 550;
+    // line-height: 90px;
+    text-align: left;
+    text-transform: uppercase;
+    transition: opacity 0.5s ease;
+}
+
+.about-company {
+    padding-bottom: 108px;
+}
+
+.about-us {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 108px 99px;
+}
+
+.about-us__header {
+    text-transform: uppercase;
+    font-family: Magistral;
+    font-size: 48px;
+    font-weight: 700;
+    align-self: center;
+}
+
+.about-us__descr {
+    width: 74%;
+    font-family: OpenSans;
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 34.05px;
+    text-align: left;
+}
+
+.offers {
+    padding: 36px 109px;
+    border-radius: 50px;
+    background-color: #d90000;
+}
+
+.offers__block {
+    background-size: contain;
+    background-image: url(../img/index/offers.png);
+    background-repeat: no-repeat;
+    background-position: right;
+}
+
+.offers__header {
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    color: white;
+    font-family: Magistral;
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.offers__labels {
+    display: flex;
+    flex-direction: column;
+    row-gap: 16px;
+
+    .label {
+        border-radius: 88px;
+        width: fit-content;
+        background-color: #f5f5f5;
+        padding: 9px 19px;
+
+        font-family: OpenSans;
+        font-size: 25px;
+        font-weight: 600;
+    }
+}
+
+.advantages {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 110px;
+
+    padding: 50px 308px;
+
+    background-color: #f5f5f5;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.advantages__block {
+    display: flex;
+    padding-top: 102px;
+    flex-direction: column;
+    background-repeat: no-repeat;
+    background-position: center top;
+}
+
+.advantages__block-1 {
+    background-image: url(../img/index/graph.svg);
+}
+
+.advantages__block-2 {
+    background-image: url(../img/index/notebook.svg);
+}
+
+.advantages__block-3 {
+    background-image: url(../img/index/team.svg);
+}
+
+.advantages__header {
+    margin-bottom: 8px;
+
+    text-transform: uppercase;
+    font-family: OpenSans;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.advantages__descr {
+    font-family: OpenSans;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24.51px;
+}
+
+.companies {
+    padding: 45px 0 60px 0;
+    // display: flex;
+    gap: 67px;
+    // overflow-x: scroll;
+    // scroll-snap-type: x mandatory;
+}
+
+.steps {
+    padding-left: 310px;
+    padding-right: 310px;
+    padding-bottom: 144px;
+}
+
+.steps__header {
+    margin-bottom: 108px;
+
+    text-transform: uppercase;
+    font-family: Magistral;
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.steps__block {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    row-gap: 66px;
+    column-gap: 230px;
+}
+
+.steps__step {
+    display: flex;
+    gap: 22px;
+}
+
+.steps__number {
+    padding: 6px 14px;
+    border-radius: 100%;
+    background-color: #141414;
+    height: fit-content;
+
+    color: white;
+    font-family: OpenSans;
+    font-size: 25px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.steps__descr {
+    font-family: OpenSans;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24.51px;
+}
+
+.steps__bold {
+    font-weight: 700;
+}
+
+.contact-form {
+    .contact-form__input {
+        border: 2px solid #d90000;
+    }
+
+    .contact-form__btn {
+        background-color: #d90000;
+    }
+}
+
+.section {
+    min-height: 10vh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    // flex-wrap: wrap;
+}
+
+@keyframes moveSlideshow {
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.companies-carusel {
+    transform: translate3d(0, 0, 0); /* Hey browser, please use my GPU */
+    position: relative;
+    overflow: hidden;
+    animation-name: moveSlideshow;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-duration: 40s;
+    animation-direction: normal;
+    animation-delay: 0s;
+    display: flex;
+    gap: 100px;
+    width: max-content;
+    min-width: 200%;
+    flex-shrink: 0;
+}
+
+.companies__bar {
+    width: 50%;
+    flex-shrink: 0;
+    opacity: 1;
+}
+
+.companies {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    align-items: flex-end;
+}
+
+.companies__logo {
+    user-select: none;
+    height: 60px;
+    // min-width: 220px;
+    // width: 220px;
+    display: flex;
+    // justify-content: center;
+    align-items: center;
+    opacity: 1;
+}
+
+@media (max-width: 1400px) {
+    // INDEX
+    .hero__header {
+        padding: 210px 0;
+        padding-right: 30vw;
+
+        line-height: 7vw;
+        font-size: 50px;
+    }
+
+    .about-us {
+        padding: 56px 0px;
+
+        &__header {
+            font-size: 38px;
+        }
+
+        &__descr {
+            font-size: 20px;
+        }
+    }
+
+    .offers {
+        padding-left: 100px;
+        padding-right: 100px;
+        padding-bottom: 460px;
+        background-size: auto;
+        background-image: url(../img/index/offers.png);
+        background-repeat: no-repeat;
+        background-position: bottom 30px center;
+
+        &__block {
+            background: none;
+        }
+
+        &__header {
+            font-size: 44px;
+        }
+
+        &__labels {
+            .label {
+                font-size: 22px;
+            }
+        }
+    }
+
+    .advantages {
+        padding: 40px 100px;
+        column-gap: 50px;
+        &__header {
+            font-size: 20px;
+        }
+    }
+
+    .steps {
+        padding: 0 50px;
+        padding-bottom: 74px;
+
+        &__header {
+            margin-bottom: 50px;
+            font-size: 44px;
+        }
+
+        &__block {
+            column-gap: 90px;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    // INDEX
+    .about-us {
+        &__header {
+            font-size: 34px;
+        }
+
+        &__descr {
+            font-size: 17px;
+        }
+    }
+
+    .offers {
+        padding-left: 50px;
+        padding-right: 50px;
+        padding-bottom: 400px;
+        background-size: 60%;
+
+        &__header {
+            font-size: 40px;
+        }
+
+        &__labels {
+            .label {
+                font-size: 20px;
+            }
+        }
+    }
+
+    .about-company {
+        padding-bottom: 50px;
+    }
+
+    .advantages {
+        column-gap: 17px;
+
+        &__block {
+            padding-top: 90px;
+            background-size: 40%;
+        }
+
+        &__header {
+            // text-align: center;
+            font-size: 17px;
+        }
+
+        &__descr {
+            font-size: 15px;
+        }
+    }
+
+    .companies {
+        padding-bottom: 40px;
+        gap: 50px;
+
+        &__logo {
+            height: 40px;
+        }
+    }
+
+    .companies-carusel {
+        gap: 50px;
+    }
+
+    .steps {
+        padding-bottom: 34px;
+
+        &__header {
+            font-size: 38px;
+        }
+
+        &__step {
+            gap: 15px;
+        }
+
+        &__number {
+            padding: 6px 13px;
+            font-size: 22px;
+        }
+
+        &__descr {
+            font-size: 14px;
+        }
+    }
+}
+
+@media (max-width: 520px) {
+    //INDEX
+    .hero {
+        background-position: right -580px center;
+    }
+
+    .hero__header {
+        font-size: 30px;
+        line-height: 30px;
+    }
+
+    .advantages {
+        display: flex;
+        flex-direction: column;
+
+        &__block {
+            background-size: auto;
+            padding-top: 100px;
+        }
+    }
+
+    .steps__block {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .about-us {
+        flex-direction: column;
+        padding-top: 30px;
+        padding-bottom: 30px;
+
+        &__header {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        &__descr {
+            width: 100%;
+            font-size: 15px;
+        }
+    }
+
+    .offers {
+        border-radius: 30px;
+        padding: 25px 15px;
+        background-image: none;
+
+        &__block {
+            background: transparent;
+        }
+
+        &__header {
+            font-size: 25px;
+            margin-bottom: 10px;
+        }
+
+        &__labels {
+            .label {
+                font-size: 12px;
+            }
+        }
+    }
+
+    .advantages {
+        row-gap: 35px;
+        padding: 30px 20px;
+
+        &__block {
+            padding-top: 110px;
+        }
+
+        &__header {
+            font-size: 15px;
+        }
+
+        &__descr {
+            font-size: 13px;
+        }
+    }
+
+    .companies {
+        gap: 35px;
+    }
+
+    .companies__logo {
+        height: 25px;
+    }
+
+    .companies-carusel {
+        animation-duration: 20s;
+        gap: 35px;
+    }
+
+    .steps {
+        &__header {
+            font-size: 25px;
+        }
+
+        &__block {
+            row-gap: 25px;
+        }
+
+        &__number {
+            margin-top: 3px;
+            padding: 3px 9px;
+            font-size: 16px;
+        }
+    }
+}

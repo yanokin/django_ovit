@@ -1,0 +1,28 @@
+{% extends "baseEditor.html" %} {% block content %}
+<div class="grid xl:grid-cols-4 md:grid-cols-3 sm:grid-cols-2 gap-8 pt-36 sm:px-[35vh]">
+    <div class="panel">
+        <h2 class="panel__title">Статьи</h2>
+        <ul class="panel__list">
+            <li class="panel__list-item"><a href="{% url "editor:createArticle" %}">Создать статью</a></li>
+            <li class="panel__list-item"><a href="{% url "editor:listArticle" %}">Список статей</a></li>
+        </ul>
+    </div>
+    <div class="panel">
+        <h2 class="panel__title">SEO</h2>
+        <ul class="panel__list">
+            <li class="panel__list-item"><a href="{% url "editor:listPage" %}">Список страниц</a></li>
+        </ul>
+    </div>
+    <div class="panel">
+        <h2 class="panel__title">Формы</h2>
+        <ul class="panel__list">
+            <li class="panel__list-item"><a href="{% url "editor:feedbackList" %}">Запросы на обратную связь</a></li>
+        </ul></div>
+    <div class="panel">
+        <h2 class="panel__title">В разработке...</h2></div>
+    <div class="panel">
+        <h2 class="panel__title">В разработке...</h2></div>
+    <div class="panel">
+        <h2 class="panel__title">В разработке...</h2></div>
+</div>
+{% endblock %}

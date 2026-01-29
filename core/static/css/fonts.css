@@ -1,0 +1,57 @@
+@charset "UTF-8";
+/*Шрифт Roboto*/
+@font-face {
+  font-family: 'Magistral';
+  font-display: swap;
+  src: local("Magistral-Bold"), url("../fonts/Magistral-Bold.ttf") format("truetype");
+  font-weight: bold;
+  font-style: normal; }
+
+@font-face {
+  font-family: 'Magistral';
+  font-display: swap;
+  src: local("Magistral-Medium"), url("../fonts/Magistral-Medium.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal; }
+
+@font-face {
+  font-family: 'Magistral';
+  font-display: swap;
+  src: local("Magistral-Book"), url("../fonts/Magistral-Book.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal; }
+
+@font-face {
+  font-family: 'Magistral';
+  font-display: swap;
+  src: local("Magistral-ExtraBold"), url("../fonts/Magistral-ExtraBold.ttf") format("truetype");
+  font-weight: 1000;
+  font-style: normal; }
+
+@font-face {
+  font-family: 'OpenSans';
+  font-display: swap;
+  src: local("OpenSans-Bold"), url("../fonts/OpenSans-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal; }
+
+@font-face {
+  font-family: 'OpenSans';
+  font-display: swap;
+  src: local("OpenSans-Regular"), url("../fonts/OpenSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal; }
+
+@font-face {
+  font-family: 'OpenSans';
+  font-display: swap;
+  src: local("OpenSans-Light"), url("../fonts/OpenSans-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal; }
+
+@font-face {
+  font-family: 'OpenSans';
+  font-display: swap;
+  src: local("OpenSans-SemiBold"), url("../fonts/OpenSans-SemiBold.ttf") format("truetype");
+  font-weight: 1000;
+  font-style: normal; }

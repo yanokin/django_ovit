@@ -1,0 +1,78 @@
+{% extends "baseEditor.html" %} {% load filterDict %}{% load static %}{% load sass_tags %} {% block css %}
+<link
+    href="{% static 'css/editor.css' %}"
+    rel="stylesheet"
+    type="text/css" />
+{% endblock %} {% block content %}
+<div class="px-80 pt-28">
+    <h2 class="text-center text-3xl mb-3">Список страниц</h2>
+    <table class="w-full table-auto border-2 border-gray-300">
+        <thead>
+            <tr>
+                <th class="article-list__title">Ссылка</th>
+                <th class="article-list__title">Заголовок</th>
+                <th class="article-list__title">Описание</th>
+                <th class="article-list__title">Ключевые слова</th>
+                <th class="article-list__title"></th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for page in pages %}
+            <tr class="article-list__item">
+                <td class="url w-1/5">
+                    {% if page.kind == 'self' %}
+                        <a
+                            href="{% url pages_url|get_item:page.name %}"
+                            target="_blank"
+                            >ovitec.ru/...{{ page_url_views | get_item:page.name }}</a
+                        >
+                    {% elif page.kind == 'article' %}
+                        <a
+                        href="{% url pages_url|get_item:page.name page.name %}"
+                        target="_blank"
+                        >ovitec.ru/...{{ page_url_views | get_item:page.name }}</a
+                        >
+                    {% else %}
+                        <a title="Используется для новых страниц или для страниц без SEO">Исходное значение</a>
+                    {% endif %}
+                </td> 
+                <td class="title w-1/5">{{ page.title }}</td>
+                <td class="title w-1/5">{{ page.description | truncatechars_html:50 }}</td>
+                <td class="title w-1/5">{{ page.keywords | truncatechars_html:50 }}</td>
+                <td class="actions w-1/6">
+                    <div class="flex justify-around">
+                        <a href="{% url 'editor:editPage' page.id %}"
+                            ><svg
+                                xmlns="http://www.w3.org/2000/svg"
+                                fill="none"
+                                viewBox="0 0 24 24"
+                                stroke-width="1.5"
+                                stroke="black"
+                                class="size-6">
+                                <path
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    d="m16.862 4.487 1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L10.582 16.07a4.5 4.5 0 0 1-1.897 1.13L6 18l.8-2.685a4.5 4.5 0 0 1 1.13-1.897l8.932-8.931Zm0 0L19.5 7.125M18 14v4.75A2.25 2.25 0 0 1 15.75 21H5.25A2.25 2.25 0 0 1 3 18.75V8.25A2.25 2.25 0 0 1 5.25 6H10" />
+                            </svg>
+                        </a>
+                        </span>
+                    </div>
+                </td> 
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+<script>
+    let drafts = document.getElementsByClassName("draft");
+    for (let draft of drafts) {
+        if (draft.innerHTML != "True") {
+            draft.innerHTML =
+                '<div><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="green" class="size-6"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" /></svg></div>';
+        } else {
+            draft.innerHTML =
+                '<div><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="red" class="size-6"><path stroke-linecap="round" stroke-linejoin="round" d="m9.75 9.75 4.5 4.5m0-4.5-4.5 4.5M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" /></svg></div>';
+        }
+    }
+</script>
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends "base.html" %} {% load static %} {% block css %} {% load sass_tags %}
+<link
+    href="{% sass_src 'css/articles.scss' %}"
+    rel="stylesheet"
+    type="text/css" />
+{% endblock %} {% block content %}
+<section>
+    <div class="articles-container container">
+        <h2 class="blog-title">Статьи</h2>
+        <div class="articles">
+            {% for article in articles %}
+            <div
+                class="articles__item"
+                onclick="window.location='{% url 'core:article' article.slug %}'">
+                <p class="articles__tag">{{ article.tag }}</p>
+                <div
+                    class="articles__thumbnail"
+                    style='background-image: url("/{{ article.thumbnail }}")'></div>
+                <p class="articles__date">{{ article.created_date }}</p>
+                <h3 class="articles__title"> {{ article.title | truncatechars_html:40 }}</h3>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</section>
+{% endblock %}

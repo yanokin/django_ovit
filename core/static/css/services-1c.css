@@ -1,0 +1,656 @@
+@charset "UTF-8";
+.nav__link {
+  color: black; }
+
+.hero-1c {
+  position: relative;
+  padding: 240px 1073px 183px 200px;
+  background-image: url("../img/1с/notebook.png");
+  background-repeat: no-repeat;
+  background-position: right bottom 55px; }
+
+.hero-1c__header {
+  text-transform: uppercase;
+  font-family: Magistral;
+  font-size: 55px;
+  font-weight: 700;
+  line-height: 66px; }
+
+.hero-1c__line {
+  position: absolute;
+  background-color: #8e54fc;
+  width: 100%;
+  height: 55px;
+  left: 0px;
+  bottom: 0;
+  transform: skew(-1.7deg) rotateZ(-1.8deg);
+  padding-left: 25px;
+  margin: 0;
+  padding: 0;
+  overflow: hidden; }
+
+@keyframes moveSlideshow {
+  100% {
+    transform: translateX(-50%); } }
+
+.line {
+  transform: translate3d(0, 0, 0);
+  /* Hey browser, please use my GPU */
+  position: relative;
+  overflow: hidden;
+  animation-name: moveSlideshow;
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+  animation-duration: 80s;
+  animation-direction: normal;
+  animation-delay: 0s;
+  display: flex;
+  width: max-content;
+  gap: 6px;
+  min-width: 105%;
+  flex-shrink: 0; }
+
+.line__bar {
+  width: fit-content;
+  flex-shrink: 0;
+  opacity: 1; }
+
+.line__block {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  align-items: flex-end; }
+
+.line__text {
+  color: white;
+  user-select: none;
+  height: 60px;
+  display: flex;
+  gap: 6px;
+  justify-self: center;
+  align-self: center;
+  opacity: 1; }
+  .line__text svg {
+    margin-top: 4px;
+    justify-self: center; }
+
+.promo {
+  display: flex;
+  flex-direction: column;
+  padding: 150px 310px;
+  padding-right: 1074px;
+  background-image: url("../img/1с/promo.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: right 200px center; }
+
+.promo__price {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 15px;
+  margin-bottom: -12px; }
+  .promo__price .price {
+    position: relative;
+    background: linear-gradient(97.81deg, #8e54fc 41.33%, #39a1ff 97.43%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-family: Magistral;
+    font-size: 7vw;
+    font-weight: 700;
+    line-height: 150px; }
+    .promo__price .price::after {
+      z-index: -1;
+      content: '2 400';
+      position: absolute;
+      left: 0;
+      text-shadow: 0px 4px 4px #00000040; }
+  .promo__price div {
+    display: flex;
+    flex-direction: column; }
+    .promo__price div span {
+      padding-left: 7px;
+      padding-right: 5px;
+      text-transform: uppercase;
+      font-family: OpenSans;
+      font-size: 25.71px;
+      font-weight: 700; }
+    .promo__price div .promo__line {
+      height: 2px;
+      background-color: black; }
+
+.promo__price-block {
+  margin-bottom: 20px; }
+  .promo__price-block .promo__text {
+    color: #14141452;
+    font-family: OpenSans;
+    font-size: 23px;
+    font-weight: 400;
+    line-height: 34.05px;
+    letter-spacing: 0.33em;
+    text-align: center; }
+
+.promo__header {
+  margin-bottom: 20px;
+  text-align: center;
+  font-family: OpenSans;
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 34.05px; }
+
+.promo__descr {
+  margin-bottom: 55px;
+  font-family: OpenSans;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 21.79px;
+  text-align: left; }
+
+.promo__btn {
+  align-self: center;
+  padding: 10px 38px;
+  width: 60%;
+  background: transparent;
+  border: 1px solid #141414;
+  border-radius: 30px;
+  font-family: OpenSans;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 34.05px;
+  text-align: center;
+  cursor: pointer;
+  transition: color 0.2s linear, background 0.5s ease; }
+  .promo__btn:hover {
+    border-color: white;
+    color: white;
+    background: linear-gradient(97.14deg, #8e54fc 24.22%, #39a1ff 102.82%); }
+
+.advantages-1с {
+  padding: 40px 271px 70px 271px;
+  display: flex;
+  gap: 48px; }
+  .advantages-1с__block {
+    width: 100%;
+    padding: 120px 50px 30px 55px;
+    box-shadow: 0px 0px 30px 0px #00000024;
+    border-radius: 30px;
+    background-repeat: no-repeat;
+    background-position: center top 35px; }
+  .advantages-1с__descr {
+    font-family: OpenSans;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 21.79px;
+    text-align: left; }
+  .advantages-1с .star {
+    background-image: url("../img/1с/star.svg"); }
+  .advantages-1с .wallet {
+    background-image: url("../img/1с/wallet.svg"); }
+  .advantages-1с .rocket {
+    background-image: url("../img/1с/rocket.svg"); }
+
+.tasks {
+  padding: 70px 200px; }
+  .tasks__text {
+    padding-left: 109px;
+    padding-right: 109px;
+    padding-bottom: 90px; }
+  .tasks__header {
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    font-family: Magistral;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 57.6px;
+    text-align: left; }
+  .tasks__descr {
+    font-family: OpenSans;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24.51px;
+    text-align: left; }
+
+.tasks__block {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 80px;
+  padding: 59px 109px;
+  background-color: #141414;
+  border-radius: 50px;
+  color: white; }
+
+.task {
+  position: relative; }
+  .task__number {
+    position: absolute;
+    top: 0;
+    right: 0;
+    height: 100%;
+    color: black;
+    user-select: none;
+    z-index: 1;
+    font-family: OpenSans;
+    line-height: 27vh;
+    font-weight: 700;
+    font-size: 270px; }
+  .task__header {
+    position: relative;
+    z-index: 10;
+    color: white;
+    font-family: Magistral;
+    font-size: 25px;
+    font-weight: 700;
+    line-height: 30px;
+    text-align: left; }
+  .task__list {
+    position: relative;
+    z-index: 10;
+    list-style-type: disc;
+    list-style-position: inside;
+    color: white; }
+  .task__item {
+    font-family: OpenSans;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24.51px;
+    text-align: left; }
+
+.rent {
+  padding: 120px 1160px 116px 190px;
+  background-image: url("../img/1с/1c_clouds.png");
+  background-repeat: no-repeat;
+  background-position: right top; }
+  .rent__header {
+    margin-bottom: 44px;
+    text-transform: uppercase;
+    font-family: Magistral;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 57.6px;
+    text-align: left; }
+  .rent__title {
+    text-transform: uppercase;
+    font-family: OpenSans;
+    font-size: 25px;
+    font-weight: 400;
+    line-height: 34.05px;
+    text-align: left; }
+  .rent__list {
+    list-style-type: disc;
+    list-style-position: inside; }
+  .rent__item {
+    font-family: OpenSans;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24.51px;
+    text-align: left; }
+
+.choose {
+  background-color: #141414; }
+  .choose__header {
+    padding: 24px;
+    color: white;
+    font-family: Magistral;
+    font-size: 70.33px;
+    font-weight: 700;
+    line-height: 84.4px;
+    text-align: center; }
+
+.versions {
+  padding: 115px 192px;
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 80px; }
+  .versions__block:nth-child(1) {
+    grid-column: 1 / 7;
+    background-image: url(../img/1с/window.png); }
+  .versions__block:nth-child(2) {
+    grid-column: 7 / 13;
+    background-image: url(../img/1с/money.png); }
+  .versions__block:nth-child(3) {
+    grid-column: 1 / 5; }
+  .versions__block:nth-child(4) {
+    grid-column: 5 / 9; }
+  .versions__block:nth-child(5) {
+    grid-column: 9 / 13; }
+  .versions__block:nth-child(6) {
+    grid-column: 1 / 7;
+    background-image: url(../img/1с/contract.png); }
+  .versions__block:nth-child(7) {
+    grid-column: 7 / 13;
+    background-image: url(../img/1с/calendar.png); }
+  .versions__block {
+    padding: 45px 35px;
+    box-shadow: 2px 3px 4px 2px #00000040;
+    background: #f5f5f5;
+    border-radius: 20px;
+    transition: box-shadow 0.5s ease;
+    display: flex;
+    flex-direction: column; }
+    .versions__block:hover {
+      box-shadow: 5px 4px 5px 2px #ffdc00; }
+    .versions__block .versions__logo {
+      margin-bottom: 43px; }
+    .versions__block .versions__header {
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      font-family: OpenSans;
+      font-size: 24.3px;
+      font-weight: 700;
+      line-height: 33.09px;
+      text-align: left; }
+    .versions__block .versions__descr {
+      font-family: OpenSans;
+      font-size: 21px;
+      font-weight: 400;
+      line-height: 28.6px;
+      text-align: left; }
+  .versions__block-big {
+    display: block;
+    padding: 40px;
+    background-repeat: no-repeat;
+    background-position: right 20px bottom 40px; }
+    .versions__block-big .versions__descr {
+      padding-right: 255px;
+      font-family: OpenSans;
+      font-size: 24px;
+      font-weight: 400;
+      line-height: 32.68px;
+      text-align: left; }
+  .versions__title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 34px; }
+    .versions__title .versions__header {
+      text-transform: uppercase;
+      font-family: OpenSans;
+      font-size: 32.54px;
+      font-weight: 700;
+      text-align: center; }
+
+.consultation {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+  padding-bottom: 108px;
+  padding-left: 540px;
+  padding-right: 540px; }
+  .consultation__header {
+    font-family: Magistral;
+    font-size: 56.71px;
+    font-weight: 700;
+    line-height: 68.05px;
+    text-align: center; }
+  .consultation__btn {
+    padding: 17px 110px;
+    background-color: transparent;
+    border-radius: 40px;
+    outline: none;
+    border: none;
+    border: 2px solid black;
+    text-transform: uppercase;
+    font-family: OpenSans;
+    font-size: 24.77px;
+    font-weight: 700;
+    line-height: 33.73px;
+    text-align: left;
+    cursor: pointer;
+    transition: color 0.2s linear, background 0.5s ease; }
+    .consultation__btn:hover {
+      border-color: white;
+      color: white;
+      background: linear-gradient(97.14deg, #8e54fc 24.22%, #39a1ff 102.82%); }
+
+@media (max-width: 1400px) {
+  .hero-1c {
+    padding: 220px 100px 80px 100px;
+    background-position: right center 2vw;
+    background-size: 65vw; }
+  .hero-1c__header {
+    padding-right: 170px;
+    font-size: 40px; }
+  .hero-1c__line {
+    display: none; }
+  .promo {
+    background: none;
+    padding: 70px 100px; }
+    .promo__price .price {
+      font-size: 20vh; }
+  .promo__price-block {
+    align-self: center; }
+  .promo__header,
+  .promo__descr {
+    padding-left: 50px;
+    padding-right: 50px; }
+  .advantages-1с {
+    gap: 20px;
+    padding: 30px 100px;
+    padding-bottom: 50px; }
+  .tasks {
+    padding: 50px 100px; }
+    .tasks__text {
+      padding-left: 10px;
+      padding-right: 10px;
+      padding-bottom: 40px; }
+    .tasks__header {
+      font-size: 38px;
+      line-height: 47.6px; }
+    .tasks__block {
+      gap: 60px;
+      grid-template-columns: repeat(2, 1fr);
+      padding: 60px 51px; }
+  .rent {
+    padding: 50px 100px 50px 100px;
+    background-size: 50%;
+    background-position: right bottom; }
+    .rent__header {
+      font-size: 40px; }
+  .choose__header {
+    font-size: 48px;
+    line-height: 44.4px; }
+  .versions {
+    padding: 50px 100px;
+    gap: 40px;
+    grid-template-columns: 1fr; }
+    .versions__title {
+      margin-bottom: 15px; }
+    .versions__block-big {
+      background-position: right 20px top 20px;
+      background-size: 25%; }
+      .versions__block-big .versions__header {
+        margin-bottom: 0px;
+        line-height: 34.31px;
+        padding-right: 70px; }
+      .versions__block-big .versions__descr {
+        padding-right: 270px; }
+    .versions__block {
+      padding: 45px 35px;
+      background-repeat: no-repeat;
+      background-position: right 25px center;
+      background-size: 25%; }
+      .versions__block .versions__title {
+        margin-bottom: 0px; }
+      .versions__block .versions__header {
+        margin-bottom: 15px;
+        font-size: 24px;
+        text-align: left; }
+      .versions__block .versions__logo {
+        display: none; }
+      .versions__block .versions__descr {
+        font-size: 17px; }
+    .versions__descr {
+      padding-right: 270px; }
+    .versions__block:nth-child(1) {
+      grid-column: 1 / 1; }
+    .versions__block:nth-child(2) {
+      grid-column: 1 / 1; }
+    .versions__block:nth-child(3) {
+      grid-column: 1 / 1;
+      background-image: url(../img/1с/avtomatisation.png); }
+    .versions__block:nth-child(4) {
+      grid-column: 1 / 1;
+      background-image: url(../img/1с/cart.png); }
+    .versions__block:nth-child(5) {
+      grid-column: 1 / 1;
+      background-image: url(../img/1с/helm.png); }
+    .versions__block:nth-child(6) {
+      grid-column: 1 / 1; }
+    .versions__block:nth-child(7) {
+      grid-column: 1 / 1; }
+  .consultation {
+    padding-bottom: 50px;
+    padding-left: 180px;
+    padding-right: 180px;
+    gap: 30px; }
+    .consultation__header {
+      font-size: 48px; }
+    .consultation__btn {
+      padding: 17px 80px; } }
+
+@media (max-width: 900px) {
+  .hero-1c {
+    padding: 180px 50px 80px 50px; }
+  .promo__price {
+    justify-content: center; }
+    .promo__price .price {
+      font-size: 20vh; }
+  .advantages-1с {
+    padding-left: 50px;
+    padding-right: 50px; }
+    .advantages-1с__block {
+      padding: 110px 20px 30px 20px; }
+  .tasks {
+    padding-left: 50px;
+    padding-right: 50px; }
+  .consultation {
+    padding-bottom: 50px;
+    padding-left: 100px;
+    padding-right: 100px;
+    gap: 30px; }
+    .consultation__header {
+      font-size: 38px;
+      line-height: 48.05px; }
+    .consultation__btn {
+      padding: 14px 70px;
+      font-size: 22.77px; }
+  .versions__block .versions__header {
+    padding-right: 120px; }
+  .versions__block .versions__descr {
+    padding-right: 170px; }
+  .versions__block-big .versions__descr {
+    padding-right: 170px; } }
+
+@media (max-width: 520px) {
+  .hero-1c {
+    padding: 150px 20px 150px 20px;
+    background: linear-gradient(16.67deg, #ffcc03 23.22%, #ffe047 84.21%); }
+    .hero-1c__header {
+      padding-right: 10px;
+      font-size: 22px;
+      line-height: 36px; }
+  .promo {
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 30px;
+    padding-bottom: 20px; }
+  .promo__price {
+    column-gap: 10px;
+    justify-content: space-around; }
+    .promo__price .price {
+      font-size: 11vh;
+      line-height: 90px; }
+    .promo__price div span {
+      font-size: 20px; }
+  .promo__price-block .promo__text {
+    font-size: 17px;
+    letter-spacing: 0.15em; }
+  .promo__header,
+  .promo__descr {
+    padding: 10px; }
+  .promo__header {
+    margin-bottom: 0px;
+    font-size: 18px;
+    line-height: 24.05px; }
+  .promo__descr {
+    font-size: 14px;
+    margin-bottom: 25px; }
+  .promo__btn {
+    padding: 8px 20px;
+    font-size: 20px;
+    width: 80%; }
+  .advantages-1с {
+    flex-direction: column;
+    padding-bottom: 30px;
+    padding-left: 25px;
+    padding-right: 25px; }
+    .advantages-1с__block {
+      padding: 20px;
+      padding-top: 110px; }
+  .tasks {
+    padding-top: 30px;
+    padding-bottom: 0px;
+    padding-left: 20px;
+    padding-right: 20px; }
+    .tasks__header {
+      font-size: 24px;
+      line-height: 27.6px; }
+    .tasks__descr {
+      font-size: 14px; }
+    .tasks__block {
+      grid-template-columns: 1fr;
+      border-radius: 20px;
+      padding: 20px;
+      gap: 30px; }
+  .task__number {
+    font-size: 35vw; }
+  .task__header {
+    font-size: 22px;
+    line-height: 25px; }
+  .task__item {
+    font-size: 16px;
+    line-height: 24 0.51px; }
+  .rent {
+    padding: 70px 20px 30px 20px;
+    background: none; }
+    .rent__header {
+      margin-bottom: 24px;
+      font-size: 34px;
+      line-height: 37.6px; }
+    .rent__title {
+      font-size: 20px; }
+    .rent__item {
+      font-size: 14px; }
+  .choose__header {
+    padding: 10px;
+    font-size: 20.33px;
+    line-height: 30.4px; }
+  .consultation {
+    padding-left: 10px;
+    padding-right: 10px; }
+    .consultation__header {
+      font-size: 22px;
+      line-height: 40.4px; }
+    .consultation__btn {
+      padding: 10px 30px;
+      font-size: 18px; }
+  .versions {
+    padding: 50px 20px; }
+    .versions__title {
+      padding: 20px 0;
+      align-items: center; }
+    .versions__block {
+      padding: 15px;
+      border-radius: 15px;
+      background-position: top 20px right 20px; }
+      .versions__block .versions__header {
+        margin-bottom: 00px;
+        font-size: 18px;
+        padding: 20px 0;
+        padding-right: 70px; }
+      .versions__block .versions__descr {
+        padding-right: 10px; }
+    .versions__block-big .versions__header {
+      padding: 0 0;
+      padding-right: 70px; } }

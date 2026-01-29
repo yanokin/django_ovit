@@ -1,0 +1,233 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+body {
+    font-family: "Magistral", sans-serif;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a {
+    margin: 0;
+    padding: 0;
+}
+
+ul {
+    padding: 0;
+    list-style-type: none;
+}
+
+.visually-hidden {
+    position: absolute;
+    clip: rect(1px 1px 1px 1px);
+    /* IE6, IE7 */
+    clip: rect(1px, 1px, 1px, 1px);
+    padding: 0;
+    border: 0;
+    height: 1px;
+    width: 1px;
+    overflow: hidden;
+}
+
+// .container {
+//     padding-left: 320px;
+//     padding-right: 320px;
+//     font-family: "Magistral";
+// }
+
+// .header {
+//     height: 75px;
+//     text-align: center; 
+//     padding: 10px;
+//     font-size: 30px;
+//     line-height: 0.8;
+//     color: white;
+//     background-color: #D90000;
+//     border-bottom: 3px double white ;
+// }
+
+// .panel {
+//     display: grid;
+//     padding: 40px 500px;
+//     grid-template-columns: repeat(4, 1fr);
+//     gap: 30px;
+
+//     &__item {
+//         padding: 10px;
+//         aspect-ratio: 1 / 1;
+//         border: 1px dotted black;
+
+//         &:hover {
+//             border: 1px solid black;
+//         }
+//     }
+
+//     &__title {
+//         text-align: center;
+//         font-size: 18px;
+//     }
+
+//     &__list {
+//         padding-left: 12px;
+//         font-size: 14px;
+//         list-style-type: circle;
+
+//         &-item:not(:last-child) { 
+//             margin-bottom: 8px;
+//         }
+//     }
+// }
+
+// .create-article {
+//     padding: 20px 150px;
+
+//     &__title {
+//         text-align: center;
+//         font-size: 30px;
+//         margin-bottom: 10px;
+//     }
+
+//     &__wrapper {
+//         display: flex;
+//     }
+
+//     .left {
+//         width: 40%;
+//     }
+
+//     .right {
+//         width: 1120px;
+//     }
+
+//     &__form {
+//         display: flex;
+//         flex-direction: column;
+//         gap: 10px;
+
+//         div {
+//             label {
+//                 display: block;
+//                 margin-bottom: 6px;
+
+//                 font-size: 18px;
+//                 font-weight: 600;
+//             }
+//         }
+
+//         button {
+//             padding: 5px 10px;
+//             width: fit-content;
+//         }
+//     }
+// }
+
+
+// //Список статей
+
+// .article-list-wrapper {
+//     padding-left: 350px;
+//     padding-right: 350px;
+// }
+
+// .article-list {
+//     width: 100%;
+
+//     border-collapse: collapse;
+
+//     th {
+//         font-size: 20px;
+//         border: 1px solid gray;
+//     }
+
+//     tr {
+//         transition: all 0.3s ease;
+//     }
+    
+//     tr:nth-child(even) {
+//         background-color: rgba(233, 233, 233, 0.384);
+//     }
+
+//     tr:hover {
+//         background-color: #d9000018;
+//     }
+
+//     &__item {
+//         td {
+//             padding: 5px 10px;
+
+//             font-size: 20px;
+//             letter-spacing: 1px;
+//             border: 1px solid gray;
+//         }
+
+//         svg {
+//             height: 20px;
+//             width: 20px;
+//         }
+
+//         .title {
+//             width: 40%;
+//             cursor: pointer;
+//         }
+
+//         .url {
+//             transition: color 0.3s ease;
+
+//             &:hover {
+//                 color:#D90000;
+//             }
+//         }
+
+//         .draft {
+//             padding: 0;
+//             div {
+//                 display: flex;
+//                 justify-content: center;
+//                 align-items: center;
+//             }
+//         }
+
+//         .date {
+//             font-size: 16px;
+//         }
+
+//         .actions {
+//             div {
+//                 display: flex;
+//                 align-items: center;
+//                 justify-content: center;
+//                 gap: 8px;
+//             }
+//         }
+//     }
+// }
+

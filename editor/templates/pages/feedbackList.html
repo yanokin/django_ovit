@@ -1,0 +1,50 @@
+{% extends "baseEditor.html" %}{% load static %}{% load sass_tags %} {% block css %}
+<link
+    href="{% static 'css/editor.css' %}"
+    rel="stylesheet"
+    type="text/css" />
+{% endblock %} {% block content %}
+<div class="px-80 pt-28">
+    <h2 class="text-center text-3xl mb-4 ">Список запросов на обратную связь</h2>
+    <table class="mb-10 w-full table-fixed border-2 border-gray-300">
+        <thead>
+            <tr>
+                <th class="article-list__title w-1/12">Дата</th>
+                <th class="article-list__title w-1/6">Имя</th>
+                <th class="article-list__title w-1/5">Телефон</th>
+                <th class="article-list__title w-1/5">Почта</th>
+                <th class="article-list__title w-2/5">Сообщение</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for feedback in feedbacks %}
+            <tr class="article-list__item">
+                <td class="date w-1/5 px-1 text-base">{{ feedback.created_date | date:"d.m.Y" }}</td>
+                <td class="title w-1/5">{{ feedback.name | truncatechars_html:40 }}</td>
+                <td class="title w-1/5">{{ feedback.phone | truncatechars_html:40 }}</td>
+                <td class="title w-1/5">{{ feedback.email | truncatechars_html:20 }}</td>
+                <td class="message cursor-pointer break-all title w-2/4 "><span class="message-short">{{ feedback.message | truncatechars_html:40 }}</span><span class="message-full hidden">{{ feedback.message }}</span></td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+<script>
+    const messageBlocks = document.querySelectorAll('.message');
+
+    messageBlocks.forEach(messageBlock => {
+     messageBlock.addEventListener('click', () => {
+      const short = messageBlock.querySelector('.message-short');
+      const full = messageBlock.querySelector('.message-full');
+    
+      if (short.style.display === 'none') {
+       short.style.display = 'inline-block';
+       full.style.display = 'none';
+      } else {
+       short.style.display = 'none';
+       full.style.display = 'inline-block';
+      }
+     });
+    });
+</script>
+{% endblock %}

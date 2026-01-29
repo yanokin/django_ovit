@@ -1,0 +1,10 @@
+{% extends 'pages/main.html' %}
+
+{% block form %}
+<h2>Связаться с нами</h2>
+<form method="post">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit" class="btn btn-primary">Отправить</button>
+</form>
+{% endblock %}

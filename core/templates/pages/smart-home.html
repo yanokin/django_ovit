@@ -1,0 +1,389 @@
+{% extends "base.html" %}{% load sass_tags %}{% load static %} {% block css %}
+<link
+    href="{% sass_src 'css/smart-home.scss' %}"
+    rel="stylesheet"
+    type="text/css" />
+<link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+{% endblock %} {% block content %} {% load static %}
+<h1 class="visually-hidden">Система Умный дом</h1>
+<section>
+    <div class="container hero-smart">
+        <!-- <div
+                class="hero-smart__header"
+                style="
+                    width: min-content;
+                    /* height: 242.96px; */
+                    position: relative;
+                ">
+                <div
+                    style="
+                        /* width: 180vh; */
+                        /* height: 194px; */
+                        left: 0px;
+                        top: 0px;
+                        position: absolute;
+                    ">
+                    <div
+                        style="
+                            left: 0px;
+                            top: 0px;
+                            position: absolute;
+                            text-align: center;
+                        ">
+                        <span
+                            style="
+                                color: white;
+                                font-size: 161.4px;
+                                font-family: Magistral;
+                                font-weight: 700;
+                                word-wrap: break-word;
+                            "
+                            >У</span
+                        ><span
+                            style="
+                                color: white;
+                                font-size: 126.87px;
+                                font-family: Magistral;
+                                font-weight: 700;
+                                word-wrap: break-word;
+                            "
+                            >мный </span
+                        ><span
+                            style="
+                                color: white;
+                                font-size: 161.4px;
+                                font-family: Magistral;
+                                font-weight: 700;
+                                word-wrap: break-word;
+                            "
+                            >Д</span
+                        ><span
+                            style="
+                                color: white;
+                                font-size: 126.87px;
+                                font-family: Magistral;
+                                font-weight: 700;
+                                word-wrap: break-word;
+                            "
+                            >ом</span
+                        >
+                    </div>
+                    <div
+                        style="
+                            left: 126.63px;
+                            top: 15.29px;
+                            position: absolute;
+                            text-align: center;
+                            color: white;
+                            font-size: 48px;
+                            font-family: Magistral;
+                            font-weight: 400;
+                            word-wrap: break-word;
+                        ">
+                        система
+                    </div>
+                </div>
+                <div
+                    style="
+                        /* width: 100%; */
+                        /* height: 52.67px; */
+                        -webkit-transform: skew(-20deg);
+                        -moz-transform: skew(-20deg);
+                        -o-transform: skew(-20deg);
+                        left: 1px;
+                        top: 190.29px;
+                        position: absolute;
+                        background: #d90000;
+                    "></div>
+                <div
+                    style="
+                        /* width: 100vw; */
+                        left: 177px;
+                        top: 200.48px;
+                        position: absolute;
+                        color: white;
+                        font-size: 25px;
+                        font-family: Magistral;
+                        font-weight: 400;
+                        letter-spacing: 1.25px;
+                        word-wrap: break-word;
+                    ">
+                    Управлять своим домом стало проще
+                </div>
+            </div> -->
+        <div class="wrapper">
+            <div class="top">
+                <div class="top__system">система</div>
+                <div class="top__house">
+                    <span>У</span>мный <span>Д</span>ом
+                </div>
+            </div>
+            <div class="bottom">
+                <p>Управлять своим домом стало проще</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section>
+    <div class="container what">
+        <h2 class="what__header">Что такое умный дом?</h2>
+        <p class="what__descr">
+            Умный дом - это система интеллектуального управления домом. Такая
+            система делает вашу жизнь проще и намного комфортнее. Настройте
+            сценарии один раз, и умный дом будет все делать за вас!
+        </p>
+        <p class="what__descr">Например, сценарий «Прихожу домой»</p>
+        <p class="what__descr">
+            Подъезжая к дому, вы можете открыть ворота гаража или дверь
+            квартиры, включить подогрев полов, включить освещение. Система также
+            может сделать это автоматически, определив вашу геолокацию.
+        </p>
+    </div>
+</section>
+<section>
+    <div class="container how">
+        <h2 class="how__header">Как работает умный дом?</h2>
+        <p class="how__descr smart-descr">
+            <span class="how__accent">Устройства управления (хабы)</span>
+            — устройства управления получают сигнал с датчиков и управляют
+            работой устройств-исполнителей, подключенных в систему Умный дом.
+            Хабами являются: wi-fi розетка, панель и модуль управления, блок
+            управления.
+        </p>
+        <p class="how__descr smart-descr">
+            <span class="how__accent">Устройства исполнители</span>
+            — любые электроприборы, подключенные к умному дому: кондиционеры,
+            освещение, роллеты для открывания штор и т.д.
+        </p>
+        <p class="how__descr smart-descr">
+            <span class="how__accent">Датчики</span> — компактные устройства,
+            которые умеют фиксировать различные события, например утечку воды
+            или открытие двери.
+        </p>
+    </div>
+</section>
+<section>
+    <div class="container security">
+        <div class="security__block swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="security-slide security__lock">
+                        <h3 class="security__header">Умные замки</h3>
+                        <p class="security__descr">
+                            Держите свой дом доступным только для тех, кому вы
+                            хотите разрешить, не опасаясь кражи или копирования
+                            ключей. Установка электронного замка позволит вам
+                            удаленно открывать дверь и быть в курсе того, кто и
+                            когда входил в дом. Открывайте входную дверь гостям,
+                            если находитесь в ванной или заняты готовкой на
+                            кухне. <br /><br />
+                            Интеллектуальным дверным замком можно управлять с
+                            помощью отпечатка пальца, Bluetooth, RFid-карты, а
+                            также смартфона. Входы и выходы из помещения
+                            полностью фиксируются и передаются на ваш
+                            смартфон.<br /><br />
+                            Не нужно бояться, что няня или другой персонал
+                            сделают дубликат ключей. Вы можете выдать им
+                            временный доступ.
+                        </p>
+
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="security-slide security__camera">
+                        <h3 class="security__header">Видеонаблюдение</h3>
+                        <p class="security__descr">
+                            Присматривайте за домом, находясь на работе или в
+                            путешествии. Если система заметит что‑то важное,
+                            например, постороннего человека у вас дома или на
+                            крыльце, вам придёт уведомление.<br /><br />
+                            Умная камера запишет отснятый материал в формате
+                            Full HD и позволит вам просмотреть его на смартфоне.
+                            <br /><br />
+                            Так же камера оснащена встроенным датчиком движения,
+                            которая быстро реагирует и оповещает вас в режиме
+                            реального времени при обнаружении любого движения у
+                            вас дома.
+                        </p>
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="security-slide security__movement">
+                        <h3 class="security__header">Датчик движения</h3>
+                        <p class="security__descr">
+                            В ваше отсутствие, заметив движение в доме, система
+                            запустит сигнализацию, отпугнув при этом вора.
+                            Уведомление придет на ваш телефон и на пульт охраны.
+                            Отрегулируйте датчик так, чтобы он не замечал
+                            домашних питомцев, таких как ваша кошка или
+                            собака.<br />
+                            Дом, оснащенный датчиками открытия двери/окна,
+                            напомнит вам об открытых окнах. Он сделает это,
+                            когда вы собираетесь уйти на работу, ложитесь спать
+                            или когда собирается пойти дождь.
+                        </p>
+                        <div class="swiper-button-next"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section>
+    <div class="container devices">
+        <div class="swiper devices__swiper">
+            <div class="swiper-wrapper">
+                <div class="devices__slide swiper-slide">
+                    <div class="devices__text">
+                        <h3 class="devices__header">Умные системы освещения</h3>
+                        <p class="devices__descr">
+                            Представьте, что вы входите в свой дом или офис, и
+                            перед вами зажигается яркий свет. Те, что позади
+                            вас, выключаются, когда вы идете вперед, и получают
+                            ровно необходимая интенсивность освещения.<br /><br />
+                            В ночное время автоматически включится комфортная
+                            для глаз подсветка.
+                            <br /><br />
+                            СЦЕНАРИЙ КИНО: скажите: “Siri,включи фильм” и дом
+                            приготовится к просмотру. Выключится основной свет в
+                            доме, закроются шторы, в гостиной включится
+                            приглушенный свет.
+                        </p>
+                    </div>
+
+                    <img src="{% static "./img/smart-home/light.gif" %}" loading="lazy"
+                    alt="Управление освещением" class="devices__img" />
+                </div>
+                <div class="swiper-slide devices__slide">
+                    <div class="devices__text">
+                        <h3 class="devices__header">Умные шторы</h3>
+                        <p class="devices__descr">
+                            Управляйте шторами, жалюзи, рольставнями вашего дома
+                            при помощи телефона, голосом или автоматически по
+                            настроенным сценариям.<br /><br />
+                            СЦЕНАРИЙ УТРО: настройте на 9:00 пробуждение, шторы
+                            автоматически раскроются, включится расслабляющая
+                            музыка и теплый пол.
+                        </p>
+                    </div>
+
+                    <img src="{% static "./img/smart-home/curtains.png" %}"
+                    alt="Умные шторы" class="devices__img" />
+                </div>
+                <div class="swiper-slide devices__slide">
+                    <div class="devices__text">
+                        <h3 class="devices__header">Умные розетки</h3>
+                        <p class="devices__descr">
+                            Жизнь должна оцениваться по имеющемуся комфорту, а
+                            умные дома делают вашу жизнь комфортной. Уходя из
+                            дома, вам больше не нужно вспоминать, выключили ли
+                            вы утюг? Умный дом сам отключит все розетки, кроме
+                            тех, что должны быть всегда включены. <br /><br />
+                            Создавайте сценарии управления розетками. Например,
+                            заметив дым на кухне, система сама выключит тостер
+                            или духовку и включит вытяжку.
+                        </p>
+                    </div>
+
+                    <img src="{% static "./img/smart-home/sockets.png" %}"
+                    alt="Умные розетки" class="devices__img" />
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </div>
+</section>
+<section>
+    <div class="container environ">
+        <div class="environ__block">
+            <img src="{% static "./img/smart-home/climat.png" %}" alt=""
+            class="environ__img" />
+
+            <div class="environ__content">
+                <h3 class="environ__header">Климат контроль</h3>
+                <p class="environ__descr">
+                    С помощью панелей климат-контроля становится проще
+                    отслеживать и контролировать качество работы оборудования и
+                    его режимы. Да, с помощью современных систем климат-контроля
+                    вы можете контролировать температуру в доме, просто нажимая
+                    кнопку или используя голос.<br />
+                    <br />
+                    Управляйте системами отопления, вентиляции,
+                    кондиционирования, теплыми полами в помещении. Настройте
+                    сценарий, и система изменит климат в определенное время
+                    суток. Например, ночью сделает попрохладнее. А ближе к утру
+                    подогреет дом.
+                </p>
+            </div>
+        </div>
+
+        <div class="environ__block">
+            <img src="{% static "./img/smart-home/water.png" %}" alt=""
+            class="environ__img" />
+
+            <div class="environ__content">
+                <h3 class="environ__header">Умное водоснабжение</h3>
+                <p class="environ__descr">
+                    Вы больше не затопите соседей! В случае протечки воды,
+                    например, от стиральной машины, система перекроет
+                    водоснабжение и пришлет вам уведомление.<br />
+                    <br />
+                    Эффективная система полива гарантирует значительную
+                    экономию. Кроме того, контроллер следит за наличием людей на
+                    газоне. Если датчики улавливают движение, полив будет
+                    отсрочен до того момента, пока они не уйдут.
+                </p>
+            </div>
+        </div>
+        <div class="environ__block">
+            <img src="{% static "./img/smart-home/temperature.png" %}" alt=""
+            class="environ__img" />
+
+            <div class="environ__content">
+                <h3 class="environ__header">Проводной датчик температуры</h3>
+                <p class="environ__descr">
+                    Если в ванной слишком влажно, система включит вытяжку.<br />
+                    <br />
+                    Запустите сценарий «Прихожу домой», и система подогреет или
+                    охладит дом к вашему приходу. Система позволяет разумно
+                    расходовать тепло, электроэнергию и прочие ресурсы в ваше
+                    отсутствие.<br />
+                    <br />
+                    Датчик встроен в подрозетник.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %} {% block js %}
+<script type="module">
+    import Swiper from "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.mjs";
+    // Инициализация слайдера security__block
+    var swiper = new Swiper(".security__block", {
+        slidesPerView: 1,
+        slidesPerGroup: 1,
+        navigation: {
+            nextEl: ".swiper-button-next",
+        },
+        loop: true,
+    });
+
+    // Инициализация слайдера devices__swiper
+    var swiper = new Swiper(".devices__swiper", {
+        slidesPerView: 1,
+        slidesPerGroup: 1,
+        pagination: {
+            el: ".swiper-pagination",
+            clickable: true,
+        },
+        loop: true,
+        autoplay: {
+            delay: 3200,
+        },
+    });
+</script>
+{% endblock %}

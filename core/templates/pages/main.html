@@ -1,0 +1,286 @@
+{% extends "base.html" %} 
+{% load sass_tags %}
+
+
+{% block css %} 
+<link href="{% sass_src 'css/index.scss' %}" rel="stylesheet" type="text/css"/>
+{% endblock %} 
+
+{% block content %} {% load static %}
+<h1 class="visually-hidden">
+    ОВИТ - Октябрьские высокие информационные технологии
+</h1>
+<section class="section">
+    <div class="container hero lazy" id="hero">
+        <!-- <video class="hero__video" src="{% static "/img/index/home.webm" autoplay loop></video> -->
+        <h2 id="hero__header" class="hero__header">Система Умный Дом</h2>
+    </div>
+</section>
+<section class="section">
+    <div id="about-company" class="about-company container">
+        <div class="about-us">
+            <h2 class="about-us__header">О нас</h2>
+            <p class="about-us__descr">
+                Мы - молодая и динамичная компания IT-услуг полного цикла. Более
+                5 лет мы предоставляем услуги автоматизации бизнес-процессов и
+                внедряем инновации в каждый аспект Вашей жизни. Нашей целью
+                является не только разработка и предоставление качественных и
+                инновационных продуктов и услуг, но и установление долгосрочных
+                отношений с нашими клиентами.
+            </p>
+        </div>
+        <div class="offers">
+            <div class="offers__block">
+                <h3 class="offers__header">
+                    Создаём<br />
+                    Поддерживаем<br />
+                    Развиваем
+                </h3>
+                <div class="offers__labels">
+                    <div class="label">Разработка и сопровождение 1С</div>
+                    <div class="label">Умный дом</div>
+                    <div class="label">Цифровой маркетинг</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="section">
+    <div class="container advantages">
+        <div class="advantages__block advantages__block-1">
+            <h3 class="advantages__header">Высокая эффективность</h3>
+            <p class="advantages__descr">
+                Благодаря применению современных технологий и инструментов
+                управления проектами, наша команда гарантирует максимум
+                результата.
+            </p>
+        </div>
+        <div class="advantages__block advantages__block-2">
+            <h3 class="advantages__header">Прозрачная работа</h3>
+            <p class="advantages__descr">
+                Все сделки проводятся официально с оформлением договоров и
+                закрывающих документов.
+            </p>
+        </div>
+        <div class="advantages__block advantages__block-3">
+            <h3 class="advantages__header">Команда экспертов</h3>
+            <p class="advantages__descr">
+                Наши сотрудники – это команда творческих и талантливых
+                профессионалов, которые не боятся принимать вызовы и искать
+                новые возможности для роста и развития.
+            </p>
+        </div>
+    </div>
+</section>
+<section class="section">
+    <div class="companies-carusel">
+        <div class="companies__bar">
+            <div class="companies">
+                <img
+                    src="{% static "./img/index/Timurneftegaz.svg" %}"
+                    alt="Логотип Тимурнефтегаз" loading="lazy"
+                    class="companies__logo" />
+                <img
+                    src="{% static "./img/index/oubr.svg" %}"
+                    alt="Логотип ОУБР" loading="lazy"
+                    class="companies__logo" />
+                <img
+                    src="{% static "./img/index/burtis.svg" %}"
+                    alt="Логотип Буртис" loading="lazy"
+                    class="companies__logo" />
+                <img
+                    src="{% static "./img/index/ilPatio.svg" %}"
+                    alt="Логотип Патио" loading="lazy"
+                    class="companies__logo" />
+                <img
+                    src="{% static "./img/index/millenium.svg" %}"
+                    alt="Логотип Миллениум" loading="lazy"
+                    class="companies__logo" />
+                <img
+                    src="{% static "./img/index/Beauty&CO.svg" %}"
+                    alt="Логотип Beauty&Co" loading="lazy"
+                    class="companies__logo" />
+                <img
+                    src="{% static "./img/index/ongp.svg" %}"
+                    alt="Логотип Октябрьскнефтегазпроект" loading="lazy"
+                    class="companies__logo" />
+            </div>
+        </div>
+        <div class="companies__bar">
+            <div class="companies">
+                <img
+                    src="{% static "./img/index/Timurneftegaz.svg" %}"
+                    alt="Логотип Тимурнефтегаз" loading="lazy"
+                    class="companies__logo" />
+                <img
+                    src="{% static "./img/index/oubr.svg" %}"
+                    alt="Логотип ОУБР" loading="lazy"
+                    class="companies__logo" />
+                <img
+                    src="{% static "./img/index/burtis.svg" %}"
+                    alt="Логотип Буртис" loading="lazy"
+                    class="companies__logo" />
+                <img
+                    src="{% static "./img/index/ilPatio.svg" %}"
+                    alt="Логотип Патио" loading="lazy"
+                    class="companies__logo" />
+                <img
+                    src="{% static "./img/index/millenium.svg" %}"
+                    alt="Логотип Миллениум" loading="lazy"
+                    class="companies__logo" />
+                <img
+                    src="{% static "./img/index/Beauty&CO.svg" %}"
+                    alt="Логотип Beauty&Co" loading="lazy"
+                    class="companies__logo" />
+                <img
+                    src="{% static "./img/index/ongp.svg" %}"
+                    alt="Логотип Октябрьскнефтегазпроект" loading="lazy"
+                    class="companies__logo" />
+            </div>
+        </div>
+    </div>
+</section>
+<section class="section">
+    <div class="container steps">
+        <h2 class="steps__header">4 шага к переменам в бизнесе и жизни</h2>
+        <div class="steps__block">
+            <div class="steps__step">
+                <span class="steps__number">1</span>
+                <p class="steps__descr">
+                    <span class="steps__bold">Проектирование.</span>
+                    Наши специалисты составляют четкий план действий и описание
+                    ресурсов для проведения дальнейшей работы, которая будет
+                    отвечать потребностям Вашего бизнеса.
+                </p>
+            </div>
+            <div class="steps__step">
+                <span class="steps__number">2</span>
+                <p class="steps__descr">
+                    <span class="steps__bold">Внедрение.</span>
+                    Устанавливаем и настраиваем IT-решение.
+                </p>
+            </div>
+            <div class="steps__step">
+                <span class="steps__number">3</span>
+                <p class="steps__descr">
+                    <span class="steps__bold">Разработка.</span>
+                    Ваши идеи проходят реализацию нашими специалистами в
+                    практические шаги, где каждый этап согласовывается с
+                    заказчиком.
+                </p>
+            </div>
+            <div class="steps__step">
+                <span class="steps__number">4</span>
+                <p class="steps__descr">
+                    <span class="steps__bold">Тестирование.</span>
+                    Наши специалисты проводят тестирование и обеспечивают
+                    эффективную работу продукта.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="section">
+    <div id="contact" class="container contact">
+        <div class="contact__block">
+            <div class="contact__info">
+                <h2 class="contact__header">Все еще сомневаетесь?</h2>
+                <p class="contact__descr">
+                    <span class="contact__descr-head"
+                        >Закажите
+                        <span class="contact__bold">БЕСПЛАТНУЮ</span>
+                        консультацию!</span
+                    ><br />
+                    На бесплатной консультации наш менеджер подберёт лучшее
+                    IT-решение для вашего бизнеса, его стоимость и сроки
+                    внедрения.
+                </p>
+            </div>
+            <form class="contact-form" method="post">
+                {% csrf_token %}
+                {% for field in form %}
+                    {{ field }}
+                {% endfor %}
+                <p class="contact-form__agreement">
+                    Нажимая на кнопку, я соглашаюсь на обработку персональных
+                    данных и даю согласие на получение рассылки
+                </p>
+                {% if success %}
+                    <p class="contact-form__success" style="color: green">Сообщение удачно отправлено.</p>
+                {% endif %}
+                <button type="submit"  class="contact-form__btn">Отправить</button>
+              </form>
+        </div>
+    </div>
+</section>
+<script src="https://unpkg.com/imask"></script>
+<script type="module">
+    console.log('asdas')
+    const selector = document.getElementById("id_phone");
+    IMask(
+        document.getElementById('id_phone'),
+        {
+            mask: '+{7} (000) 000-00-00'
+        }
+    )
+</script>
+{% endblock content %}
+
+{% block js %}
+<script type="module" src="{% static "./js/mainHero.js" %}" />
+{% if anchor %}
+<script type='text/javascript'>
+document.addEventListener('DOMContentLoaded', function() { 
+    window.location = '#{{ anchor }}'
+
+    var lazyloadImages;    
+  
+    if ("IntersectionObserver" in window) {
+      lazyloadImages = document.querySelectorAll(".lazy");
+      var imageObserver = new IntersectionObserver(function(entries, observer) {
+        entries.forEach(function(entry) {
+          if (entry.isIntersecting) {
+            var image = entry.target;
+            image.classList.remove("lazy");
+            imageObserver.unobserve(image);
+          }
+        });
+      });
+  
+      lazyloadImages.forEach(function(image) {
+        imageObserver.observe(image);
+      });
+    } else {  
+      var lazyloadThrottleTimeout;
+      lazyloadImages = document.querySelectorAll(".lazy");
+      
+      function lazyload () {
+        if(lazyloadThrottleTimeout) {
+          clearTimeout(lazyloadThrottleTimeout);
+        }    
+  
+        lazyloadThrottleTimeout = setTimeout(function() {
+          var scrollTop = window.pageYOffset;
+          lazyloadImages.forEach(function(img) {
+              if(img.offsetTop < (window.innerHeight + scrollTop)) {
+                img.src = img.dataset.src;
+                img.classList.remove('lazy');
+              }
+          });
+          if(lazyloadImages.length == 0) { 
+            document.removeEventListener("scroll", lazyload);
+            window.removeEventListener("resize", lazyload);
+            window.removeEventListener("orientationChange", lazyload);
+          }
+        }, 20);
+      }
+  
+      document.addEventListener("scroll", lazyload);
+      window.addEventListener("resize", lazyload);
+      window.addEventListener("orientationChange", lazyload);
+    }
+  })
+    
+</script>
+{% endif %}
+{% endblock %}

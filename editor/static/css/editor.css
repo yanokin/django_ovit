@@ -1,0 +1,136 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: inherit;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+body {
+    font-family: "Magistral", sans-serif;
+}
+
+body::-webkit-scrollbar {
+    display: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+a {
+    margin: 0;
+    padding: 0;
+}
+
+ul {
+    padding: 0;
+    list-style-type: none;
+}
+
+.visually-hidden {
+    position: absolute;
+    clip: rect(1px 1px 1px 1px);
+    /* IE6, IE7 */
+    clip: rect(1px, 1px, 1px, 1px);
+    padding: 0;
+    border: 0;
+    height: 1px;
+    width: 1px;
+    overflow: hidden;
+}
+
+.panel {
+    @apply h-60 p-6 pt-4 bg-indigo-50 rounded-3xl border-b-2 border-r-2 border-indigo-300 border-opacity-10 hover:scale-105 transition-transform
+}
+
+.panel__title {
+    @apply mb-2 text-2xl leading-none text-slate-900 text-center;
+}
+
+.panel__list {
+    @apply pl-2 list-disc 
+}
+
+.panel__list-item {
+    @apply hover:text-red-500 transition-colors
+}
+
+.editor-label {
+    @apply block text-xl mb-2
+}
+
+.label-draft {
+    @apply inline mr-3
+}
+
+.editor-input__group {
+    margin-bottom: 10px;
+
+    input[type=text] {
+        @apply p-2 w-1/2 py-1 border border-solid border-slate-600 rounded
+    }
+
+    input[type=datetime-local] {
+        @apply border-black border border-solid rounded-md py-0.5 px-1.5
+    }
+
+    textarea {
+        @apply resize-none 
+    }
+} 
+
+.django-quill-widget {
+    min-height: 300px;
+}
+
+.editor-side {
+    @apply xl:w-1/2 rounded-xl bg-slate-50 py-6 px-4  shadow-slate-100 hover:drop-shadow-md transition-shadow;
+}
+
+.editor-toggle-btn {
+    @apply rounded-md bg-white border-slate-300 border-2 mr-2 mb-4 py-1 px-4
+}
+
+.article-list__title {
+    @apply border-2 border-gray-300 text-lg 
+}
+
+.article-list__item td{
+    @apply px-2 border-2 border-gray-300 text-lg
+}
+
+.draft div {
+    @apply flex justify-center
+}
+
+.edit-page__form textarea:nth-last-child(){
+    @apply w-96
+}
+
+.editor-input__group input[type=text] {
+    @apply w-full
+}
+
+.errorlist {
+    color: red;
+    font-size: 12px;
+}

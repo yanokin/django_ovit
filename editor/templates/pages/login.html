@@ -1,0 +1,18 @@
+{% extends "baseEditor.html" %} {% block content %}
+<div class="h-screen center flex justify-center items-center">
+    <form
+        method="POST"
+        class="bg-slate-100 w-fit rounded-xl p-20 pt-7 pb-7 border-slate-500 border-solid border-b-2 border-r-2 border-opacity-10">
+        <h2 class="text-3xl bold mb-6">Вход в систему</h2>
+        {% csrf_token %}
+        <label for="username" class="block mb-1">Имя пользователя:</label>
+        <input type="text" name="username" class="px-2 py-1 mb-2 rounded-md border-slate-400 border border-opacity-25" required />
+        <label for="password" class="block mb-1">Пароль:</label>
+        <input type="password" name="password" class="px-2 py-1 block mb-4 rounded-md border-slate-400 border border-opacity-25" required />
+        {% if error %}
+            <p class="text-sm text-red-500 bold mb-2">{{ error }}</p>
+        {% endif %}
+        <button class="text-gray-100 px-5 py-1 bg-slate-400 hover:bg-slate-500 transition-colors rounded-lg" type="submit">Войти</button>
+    </form>
+</div>
+{% endblock %}

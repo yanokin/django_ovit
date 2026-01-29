@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+{% load static %} {% load sass_tags %}
+<html lang="ru" prefix="og: https://ogp.me/ns#">
+    <head>
+        <meta charset="UTF-8" />
+        {% include 'django_quill/media.html' %}
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        {% block css %} {% endblock %}
+        <link
+            href="{% sass_src 'css/normalize.scss' %}"
+            rel="stylesheet"
+            type="text/css" />
+        <link
+            href="{% sass_src 'css/fonts.scss' %}"
+            rel="stylesheet"
+            type="text/css" />
+        <link
+            href="{% static 'css/editorO.css' %}"
+            rel="stylesheet"
+            type="text/css" />
+        <meta http-equiv="Content-Language" content="ru" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        {% if title %}
+        <title>{{ title }}</title>
+        {% else %}
+        <title>ОВИТ | Октябрьские высокие информационные технологии</title>
+        {% endif %}
+    </head>
+    <body class="relative">
+        <header
+            class="z-30 fixed w-full top-0 py-4 shadow-black drop-shadow-md bg-red-500 border-b-red-500 border-double border-b-2">
+            <h1 class="text-center text-white text-5xl"><a href="{% url 'editor:editorHome' %}">ОВИТ</a></h1>
+            <a class="absolute sm:right-1 right-6 md:right-18 xl:right-72 py-2 px-4 top-1/4 rounded-md bg-gray-100" href="{% url 'core:index' %}" target="_blank">Открыть сайт</a>
+        </header>
+        <main>{% block content %} {% endblock %}</main>
+    </body>
+</html>

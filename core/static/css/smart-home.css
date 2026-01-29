@@ -1,0 +1,454 @@
+.nav__link {
+  color: white; }
+
+.hero-smart {
+  background-image: url("../img/smart-home/smart-home.jpg");
+  display: flex;
+  justify-content: center;
+  backdrop-filter: blur(5px);
+  background-size: cover;
+  height: 100vh;
+  padding: 310px 26.7vw; }
+
+.wrapper {
+  /*   display: flex;
+      flex-direction: column;
+      align-items: center; */
+  width: 100%;
+  color: white; }
+
+.top {
+  padding-bottom: 2.5vw; }
+
+.top__system {
+  line-height: 1vw;
+  font-family: Magistral;
+  font-size: 3vw;
+  font-weight: 400;
+  padding-left: 7vw; }
+
+.top__house {
+  font-family: Magistral;
+  font-size: 7vw;
+  font-weight: 700;
+  line-height: 4vw; }
+
+.top__house span {
+  font-size: 9vw; }
+
+.bottom {
+  padding-top: 1vw;
+  padding-bottom: 1vw;
+  width: 100%;
+  transform: skew(-20deg);
+  -webkit-transform: skew(-20deg);
+  -moz-transform: skew(-20deg);
+  -o-transform: skew(-20deg);
+  background: #d90000;
+  font-family: Magistral;
+  font-size: 1.3vw;
+  font-weight: 400;
+  letter-spacing: 0.05em;
+  text-align: center; }
+
+.bottom p {
+  transform: skew(20deg);
+  -webkit-transform: skew(20deg);
+  -moz-transform: skew(20deg);
+  -o-transform: skew(20deg); }
+
+.what {
+  padding: 210px 310px;
+  padding-right: 1034px;
+  background-image: url(../img/smart-home/control-panel.png);
+  background-repeat: no-repeat;
+  background-position: right center; }
+
+.what__header {
+  margin-bottom: 40px;
+  font-family: Magistral;
+  font-size: 48px;
+  font-weight: 500; }
+
+.what__descr {
+  font-family: OpenSans;
+  font-size: 18px;
+  font-weight: 400; }
+
+.what__descr:not(:last-child) {
+  margin-bottom: 20px; }
+
+.how {
+  padding-bottom: 125px;
+  padding-left: 1080px;
+  padding-top: 0;
+  padding-right: 310px;
+  background-image: url("../img/smart-home/apartment.png");
+  background-repeat: no-repeat;
+  background-position: left 200px bottom 45px; }
+
+.how__header {
+  margin-bottom: 40px;
+  font-family: Magistral;
+  font-size: 48px;
+  font-weight: 500; }
+
+.how__descr {
+  font-family: OpenSans;
+  font-size: 18px;
+  font-weight: 400; }
+
+.how__descr:not(:last-child) {
+  margin-bottom: 20px; }
+
+.how__accent {
+  color: #d90000; }
+
+.security {
+  padding: 0 200px 70px 200px; }
+
+.security__block {
+  height: 100%; }
+  .security__block .swiper-wrapper {
+    align-items: stretch; }
+  .security__block .swiper-slide,
+  .security__block .swiper-slide-active {
+    position: relative;
+    height: initial; }
+    .security__block .swiper-slide .swiper-button-next,
+    .security__block .swiper-slide .swiper-button-next::after,
+    .security__block .swiper-slide-active .swiper-button-next,
+    .security__block .swiper-slide-active .swiper-button-next::after {
+      display: block;
+      top: initial;
+      bottom: 1vw;
+      color: transparent;
+      right: 18vw;
+      justify-self: center;
+      align-self: flex-end;
+      height: 50px;
+      width: 90px;
+      background-image: url("../img/smart-home/arrow.svg");
+      background-repeat: no-repeat; }
+
+.security-slide {
+  background-color: #d90000;
+  border-radius: 50px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  height: 80%;
+  padding: 62px 109px 60px 780px;
+  background-repeat: no-repeat;
+  background-size: 35vw 100%; }
+
+.security__lock {
+  background-image: url("../img/smart-home/locks.png"); }
+  .security__lock .security__descr {
+    margin-bottom: 50px; }
+
+.security__movement {
+  background-image: url("../img/smart-home/movement.png"); }
+  .security__movement .security__movement {
+    margin-bottom: 50px; }
+
+.security__camera {
+  background-image: url("../img/smart-home/camera.png"); }
+  .security__camera .security__camera {
+    margin-bottom: 50px; }
+
+.security__header {
+  margin-bottom: 32px;
+  color: white;
+  font-family: Magistral;
+  font-size: 3vw;
+  font-weight: 700;
+  line-height: 57.6px; }
+
+.security__descr {
+  height: fit-content;
+  color: white;
+  font-family: OpenSans;
+  font-size: 1vw;
+  font-weight: 400;
+  line-height: 24.51px; }
+
+.devices {
+  padding: 20px 250px 106px 250px; }
+  .devices .swiper-pagination {
+    position: absolute;
+    left: 10vw !important;
+    top: initial;
+    bottom: 3vw !important;
+    width: fit-content !important;
+    --swiper-pagination-bullet-size: 20px;
+    --swiper-pagination-color: #d90000;
+    --swiper-pagination-bullet-inactive-color: transparent;
+    --swiper-pagination-bullet-inactive-opacity: 1;
+    --swiper-pagination-bullet-horizontal-gap: 24px; }
+    .devices .swiper-pagination .swiper-pagination-bullet {
+      border: 1px solid black; }
+    .devices .swiper-pagination .swiper-pagination-bullet-active {
+      border: 0px; }
+  .devices .devices__slide {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-auto-columns: auto; }
+  .devices .devices__text {
+    padding-top: 90px;
+    padding-right: 255px;
+    padding-bottom: 150px;
+    height: max-content; }
+  .devices .devices__header {
+    margin-bottom: 34px;
+    font-family: Magistral;
+    font-size: 48px;
+    font-weight: 700; }
+  .devices .devices__descr {
+    font-family: OpenSans;
+    font-size: 18px;
+    font-weight: 400; }
+  .devices .devices__img {
+    height: 36vw;
+    border-radius: 80px; }
+
+.environ {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  padding: 106px 200px; }
+
+.environ-mobile {
+  display: none; }
+
+.environ__block {
+  padding: 0 26px 26px 26px;
+  transition: all 0.5s ease-out; }
+  .environ__block:hover {
+    color: white;
+    border-radius: 30px;
+    background-color: black; }
+
+.environ__content {
+  display: flex;
+  flex-direction: column;
+  padding: 50px 30px 0 40px; }
+
+.environ__header {
+  margin-bottom: 20px;
+  flex-grow: 2;
+  font-family: Magistral;
+  font-size: 30px;
+  font-weight: 500; }
+
+.environ__descr {
+  font-family: OpenSans;
+  font-size: 17.5px;
+  font-weight: 400; }
+
+@media (max-width: 1400px) {
+  .hero-smart {
+    padding: 250px 26.7vw; }
+  .what {
+    padding: 105px 100px;
+    padding-bottom: 50px;
+    background-image: none; }
+  .how {
+    padding: 105px 100px;
+    padding-top: 530px;
+    background-position: top center; }
+  .security {
+    padding: 0 130px 35px 130px; }
+    .security .security-slide {
+      position: initial;
+      height: min-content;
+      padding: 25px;
+      padding-top: 85vh;
+      padding-bottom: 40px;
+      background-size: 100% 85vh; }
+    .security__block .swiper-slide .swiper-button-next,
+    .security__block .swiper-slide .swiper-button-next::after,
+    .security__block .swiper-slide-active .swiper-button-next,
+    .security__block .swiper-slide-active .swiper-button-next::after {
+      position: absolute;
+      right: 34vw; }
+    .security__block .swiper-slide .swiper-button-next::after,
+    .security__block .swiper-slide-active .swiper-button-next::after {
+      display: none; }
+    .security__header {
+      margin-bottom: 5px; }
+    .security__descr {
+      font-size: 3vh; }
+  .devices {
+    padding: 0 100px 70px 100px; }
+    .devices .swiper-pagination {
+      left: 30vw !important; }
+    .devices .devices__slide {
+      grid-template-columns: 1fr; }
+    .devices .devices__text {
+      padding-top: 40px;
+      padding-right: 50px;
+      padding-left: 50px;
+      padding-bottom: 90px;
+      grid-row: 2; }
+    .devices__header {
+      text-align: center; }
+    .devices__descr {
+      text-align: center; }
+    .devices .devices__img {
+      height: 40vw;
+      justify-self: center;
+      grid-row: 1; }
+  .environ {
+    padding: 0 100px 70px 100px;
+    gap: 10px;
+    padding-bottom: 40px; }
+    .environ__block {
+      padding: 0 12px 12px 12px; }
+    .environ__content {
+      padding: 25px 15px 0 15px; }
+    .environ__img {
+      height: 30%; }
+    .environ__header {
+      margin-bottom: 15px;
+      font-size: 22px; }
+    .environ__descr {
+      font-size: 15px; } }
+
+@media (max-width: 900px) {
+  .hero-smart {
+    padding: 45vh 26.5vw;
+    text-align: left; }
+  .wrapper {
+    transform: scale(1.2); }
+  .what {
+    padding: 20px 20px;
+    padding-top: 50px; }
+    .what__header {
+      margin-bottom: 20px;
+      font-size: 44px; }
+    .what__descr {
+      font-size: 17px; }
+  .how {
+    padding: 20px 20px;
+    padding-top: 65vw;
+    background-size: 90vw; }
+    .how__header {
+      margin-bottom: 20px;
+      font-size: 44px; }
+    .how__descr {
+      font-size: 17px; }
+  .security {
+    padding: 0 50px 35px 50px; }
+    .security .security-slide {
+      border: none;
+      outline: none;
+      position: initial;
+      height: min-content;
+      padding: 25px;
+      padding-top: 85vh;
+      padding-bottom: 40px;
+      background-size: 102% 85vh;
+      background-position: center top; }
+    .security .security__header {
+      margin-bottom: 10px;
+      font-size: 5vw; }
+    .security__descr {
+      font-size: 2.5vw; }
+    .security__block .swiper-slide .swiper-button-next,
+    .security__block .swiper-slide .swiper-button-next::after,
+    .security__block .swiper-slide-active .swiper-button-next,
+    .security__block .swiper-slide-active .swiper-button-next::after {
+      right: 36vw; }
+  .devices .swiper-pagination {
+    left: 23.5vw !important; }
+  .devices .devices__text {
+    padding-top: 40px;
+    padding-right: 20px;
+    padding-left: 20px;
+    padding-bottom: 90px;
+    grid-row: 2; }
+  .environ {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 20px;
+    gap: 20px; }
+    .environ__block {
+      display: flex;
+      flex-direction: column; }
+    .environ__img {
+      align-self: center;
+      margin-left: auto;
+      margin-right: auto;
+      width: 60%; } }
+
+@media (max-width: 520px) {
+  .hero-smart {
+    height: 100vh;
+    padding: 50vh 26.5vw;
+    text-align: left;
+    align-items: flex-start;
+    justify-content: left; }
+  .wrapper {
+    transform: scale(1.6); }
+  .what {
+    padding-top: 30px; }
+    .what__header {
+      margin-bottom: 20px;
+      font-size: 34px; }
+    .what__descr {
+      font-size: 14px; }
+  .how {
+    padding-top: 80vw; }
+    .how__header {
+      margin-bottom: 20px;
+      font-size: 34px; }
+    .how__descr {
+      font-size: 14px; }
+  .security {
+    padding: 20px; }
+    .security .security-slide {
+      padding: 20px;
+      padding-top: 82vw;
+      padding-bottom: 30px;
+      background-size: 100% 80vw; }
+    .security__header {
+      font-size: 6vw; }
+    .security__descr {
+      font-size: 3.6vw; }
+    .security__block .swiper-slide .swiper-button-next,
+    .security__block .swiper-slide-active .swiper-button-next {
+      bottom: 0vw;
+      top: 95%; }
+  .devices {
+    padding: 5px; }
+    .devices .devices__img {
+      border-radius: 10px; }
+    .devices .devices__text {
+      padding-bottom: 65px; }
+    .devices .devices__header {
+      margin-bottom: 20px;
+      font-size: 30px; }
+    .devices .devices__descr {
+      text-align: left; }
+  .environ {
+    gap: 20px;
+    padding-bottom: 40px; }
+    .environ__block {
+      padding: 0 6px 16px 6px; }
+      .environ__block:hover {
+        color: black;
+        background-color: transparent; }
+    .environ__content {
+      padding: 25px 15px 0 15px; }
+    .environ__img {
+      width: 100%; }
+    .environ__header {
+      margin-bottom: 15px;
+      font-size: 22px; }
+    .environ__descr {
+      font-size: 15px; } }
+
+@media (max-width: 340px) {
+  .wrapper {
+    transform: scale(1.6); } }
